@@ -1,20 +1,20 @@
 {
-  "name": "clusterscope",
-  "package": "clusterscope",
-  "version": "1.0.0",
-  "title": "مكتبة clusterscope — مكتبة clusterscope للغة APL للغة APL",
-  "description": "مكتبة clusterscope للغة APL. كلمات عربية للغة APL تلف حزمة clusterscope.",
-  "entry": "clusterscope_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "clusterscope"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "clusterscope"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-clusterscope"
+ "name": "clusterscope",
+ "package": "clusterscope",
+ "version": "1.0.0",
+ "title": "مكتبة clusterscope للغة APL",
+ "description": "مكتبة clusterscope للغة APL. كلمات عربية للغة APL تلف حزمة clusterscope.",
+ "entry": "clusterscope_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "clusterscope"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "clusterscope"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-clusterscope"
 }
