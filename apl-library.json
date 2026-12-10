@@ -3,7 +3,7 @@
  "package": "clusterscope",
  "version": "1.0.0",
  "title": "مكتبة clusterscope للغة APL",
- "description": "مكتبة clusterscope للغة APL. كلمات عربية للغة APL تلف حزمة clusterscope.",
+ "description": "استخراج معلومات عن عناقيد الحوسبة العالية بأسماء عربية: الذاكرة، ومعلومات المهام، ورتبتها.",
  "entry": "clusterscope_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
